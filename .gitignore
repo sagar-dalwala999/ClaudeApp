@@ -31,4 +31,4 @@ next-env.d.ts
 # tests
 /coverage/
 test-results/
-.env*
+config.bat
